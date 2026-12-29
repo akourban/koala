@@ -1,0 +1,30 @@
+set(WORKERS 4)
+set(SCHEDULES dynamic static)
+set(CHUNKS 5)
+
+function(add_library_test name)
+  add_executable(${name} ${ARGN})
+  target_link_libraries(${name} PRIVATE KOALA::koala)
+  foreach(WORKER RANGE 1 ${WORKERS})
+  	foreach(SCHEDULE IN LISTS SCHEDULES)
+      foreach(CHUNK RANGE 1 ${CHUNKS})
+        add_test(NAME "${name}-${WORKER}-${SCHEDULE}-${CHUNK}" COMMAND ${name})
+        set_tests_properties(
+          "${name}-${WORKER}-${SCHEDULE}-${CHUNK}" PROPERTIES ENVIRONMENT
+          "KOALA_WORKER_COUNT=${WORKER};KOALA_SCHEDULE=${SCHEDULE},${CHUNK}"
+        )
+      endforeach ()
+  	endforeach()
+  endforeach()
+endfunction()
+
+add_library_test(add-to-all add-to-all.c)
+add_library_test(add-to-all-decrement add-to-all-decrement.c)
+add_library_test(add-to-all-twice add-to-all-twice.c)
+add_library_test(reduction-operations reduction-operations.c)
+add_library_test(sum-all sum-all.c)
+add_library_test(sum-all-decrement sum-all-decrement.c)
+add_library_test(sum-all-twice sum-all-twice.c)
+add_library_test(no-tasks no-tasks.c)
+add_library_test(one-iteration one-iteration.c)
+add_library_test(one-iteration-reduction one-iteration-reduction.c)

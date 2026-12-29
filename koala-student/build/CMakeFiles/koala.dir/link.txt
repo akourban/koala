@@ -1,0 +1,2 @@
+/usr/bin/ar qc libkoala.a CMakeFiles/koala.dir/koala.c.o
+/usr/bin/ranlib libkoala.a

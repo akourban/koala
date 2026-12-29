@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/one-iteration.dir/link.d "CMakeFiles/one-iteration.dir/one-iteration.c.o" -o one-iteration  ../libkoala.a

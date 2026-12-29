@@ -1,0 +1,321 @@
+dot-1-dynamic-1 0 0
+dot-1-dynamic-2 0 0
+dot-1-dynamic-3 0 0
+dot-1-dynamic-4 0 0
+dot-1-dynamic-5 0 0
+dot-1-static-1 0 0
+dot-1-static-2 0 0
+dot-1-static-3 0 0
+dot-1-static-4 0 0
+dot-1-static-5 0 0
+dot-2-dynamic-1 0 0
+dot-2-dynamic-2 0 0
+dot-2-dynamic-3 0 0
+dot-2-dynamic-4 0 0
+dot-2-dynamic-5 0 0
+dot-2-static-1 0 0
+dot-2-static-2 0 0
+dot-2-static-3 0 0
+dot-2-static-4 0 0
+dot-2-static-5 0 0
+dot-3-dynamic-1 0 0
+dot-3-dynamic-2 0 0
+dot-3-dynamic-3 0 0
+dot-3-dynamic-4 0 0
+dot-3-dynamic-5 0 0
+dot-3-static-1 0 0
+dot-3-static-2 0 0
+dot-3-static-3 0 0
+dot-3-static-4 0 0
+dot-3-static-5 0 0
+dot-4-dynamic-1 0 0
+dot-4-dynamic-2 0 0
+dot-4-dynamic-3 0 0
+dot-4-dynamic-4 0 0
+dot-4-dynamic-5 0 0
+dot-4-static-1 0 0
+dot-4-static-2 0 0
+dot-4-static-3 0 0
+dot-4-static-4 0 0
+dot-4-static-5 0 0
+list-1-dynamic-1 0 0
+list-1-dynamic-2 0 0
+list-1-dynamic-3 0 0
+list-1-dynamic-4 0 0
+list-1-dynamic-5 0 0
+list-1-static-1 0 0
+list-1-static-2 0 0
+list-1-static-3 0 0
+list-1-static-4 0 0
+list-1-static-5 0 0
+list-2-dynamic-1 0 0
+list-2-dynamic-2 0 0
+list-2-dynamic-3 0 0
+list-2-dynamic-4 0 0
+list-2-dynamic-5 0 0
+list-2-static-1 0 0
+list-2-static-2 0 0
+list-2-static-3 0 0
+list-2-static-4 0 0
+list-2-static-5 0 0
+list-3-dynamic-1 0 0
+list-3-dynamic-2 0 0
+list-3-dynamic-3 0 0
+list-3-dynamic-4 0 0
+list-3-dynamic-5 0 0
+list-3-static-1 0 0
+list-3-static-2 0 0
+list-3-static-3 0 0
+list-3-static-4 0 0
+list-3-static-5 0 0
+list-4-dynamic-1 0 0
+list-4-dynamic-2 0 0
+list-4-dynamic-3 0 0
+list-4-dynamic-4 0 0
+list-4-dynamic-5 0 0
+list-4-static-1 0 0
+list-4-static-2 0 0
+list-4-static-3 0 0
+list-4-static-4 0 0
+list-4-static-5 0 0
+matmul-1-dynamic-1 0 0
+matmul-1-dynamic-2 0 0
+matmul-1-dynamic-3 0 0
+matmul-1-dynamic-4 0 0
+matmul-1-dynamic-5 0 0
+matmul-1-static-1 0 0
+matmul-1-static-2 0 0
+matmul-1-static-3 0 0
+matmul-1-static-4 0 0
+matmul-1-static-5 0 0
+matmul-2-dynamic-1 0 0
+matmul-2-dynamic-2 0 0
+matmul-2-dynamic-3 0 0
+matmul-2-dynamic-4 0 0
+matmul-2-dynamic-5 0 0
+matmul-2-static-1 0 0
+matmul-2-static-2 0 0
+matmul-2-static-3 0 0
+matmul-2-static-4 0 0
+matmul-2-static-5 0 0
+matmul-3-dynamic-1 0 0
+matmul-3-dynamic-2 0 0
+matmul-3-dynamic-3 0 0
+matmul-3-dynamic-4 0 0
+matmul-3-dynamic-5 0 0
+matmul-3-static-1 0 0
+matmul-3-static-2 0 0
+matmul-3-static-3 0 0
+matmul-3-static-4 0 0
+matmul-3-static-5 0 0
+matmul-4-dynamic-1 0 0
+matmul-4-dynamic-2 0 0
+matmul-4-dynamic-3 0 0
+matmul-4-dynamic-4 0 0
+matmul-4-dynamic-5 0 0
+matmul-4-static-1 0 0
+matmul-4-static-2 0 0
+matmul-4-static-3 0 0
+matmul-4-static-4 0 0
+matmul-4-static-5 0 0
+vecmul-1-dynamic-1 0 0
+vecmul-1-dynamic-2 0 0
+vecmul-1-dynamic-3 0 0
+vecmul-1-dynamic-4 0 0
+vecmul-1-dynamic-5 0 0
+vecmul-1-static-1 0 0
+vecmul-1-static-2 0 0
+vecmul-1-static-3 0 0
+vecmul-1-static-4 0 0
+vecmul-1-static-5 0 0
+vecmul-2-dynamic-1 0 0
+vecmul-2-dynamic-2 0 0
+vecmul-2-dynamic-3 0 0
+vecmul-2-dynamic-4 0 0
+vecmul-2-dynamic-5 0 0
+vecmul-2-static-1 0 0
+vecmul-2-static-2 0 0
+vecmul-2-static-3 0 0
+vecmul-2-static-4 0 0
+vecmul-2-static-5 0 0
+vecmul-3-dynamic-1 0 0
+vecmul-3-dynamic-2 0 0
+vecmul-3-dynamic-3 0 0
+vecmul-3-dynamic-4 0 0
+vecmul-3-dynamic-5 0 0
+vecmul-3-static-1 0 0
+vecmul-3-static-2 0 0
+vecmul-3-static-3 0 0
+vecmul-3-static-4 0 0
+vecmul-3-static-5 0 0
+vecmul-4-dynamic-1 0 0
+vecmul-4-dynamic-2 0 0
+vecmul-4-dynamic-3 0 0
+vecmul-4-dynamic-4 0 0
+vecmul-4-dynamic-5 0 0
+vecmul-4-static-1 0 0
+vecmul-4-static-2 0 0
+vecmul-4-static-3 0 0
+vecmul-4-static-4 0 0
+vecmul-4-static-5 0 0
+---
+dot-1-dynamic-1
+dot-1-dynamic-2
+dot-1-dynamic-3
+dot-1-dynamic-4
+dot-1-dynamic-5
+dot-1-static-1
+dot-1-static-2
+dot-1-static-3
+dot-1-static-4
+dot-1-static-5
+dot-2-dynamic-1
+dot-2-dynamic-2
+dot-2-dynamic-3
+dot-2-dynamic-4
+dot-2-dynamic-5
+dot-2-static-1
+dot-2-static-2
+dot-2-static-3
+dot-2-static-4
+dot-2-static-5
+dot-3-dynamic-1
+dot-3-dynamic-2
+dot-3-dynamic-3
+dot-3-dynamic-4
+dot-3-dynamic-5
+dot-3-static-1
+dot-3-static-2
+dot-3-static-3
+dot-3-static-4
+dot-3-static-5
+dot-4-dynamic-1
+dot-4-dynamic-2
+dot-4-dynamic-3
+dot-4-dynamic-4
+dot-4-dynamic-5
+dot-4-static-1
+dot-4-static-2
+dot-4-static-3
+dot-4-static-4
+dot-4-static-5
+list-1-dynamic-1
+list-1-dynamic-2
+list-1-dynamic-3
+list-1-dynamic-4
+list-1-dynamic-5
+list-1-static-1
+list-1-static-2
+list-1-static-3
+list-1-static-4
+list-1-static-5
+list-2-dynamic-1
+list-2-dynamic-2
+list-2-dynamic-3
+list-2-dynamic-4
+list-2-dynamic-5
+list-2-static-1
+list-2-static-2
+list-2-static-3
+list-2-static-4
+list-2-static-5
+list-3-dynamic-1
+list-3-dynamic-2
+list-3-dynamic-3
+list-3-dynamic-4
+list-3-dynamic-5
+list-3-static-1
+list-3-static-2
+list-3-static-3
+list-3-static-4
+list-3-static-5
+list-4-dynamic-1
+list-4-dynamic-2
+list-4-dynamic-3
+list-4-dynamic-4
+list-4-dynamic-5
+list-4-static-1
+list-4-static-2
+list-4-static-3
+list-4-static-4
+list-4-static-5
+matmul-1-dynamic-1
+matmul-1-dynamic-2
+matmul-1-dynamic-3
+matmul-1-dynamic-4
+matmul-1-dynamic-5
+matmul-1-static-1
+matmul-1-static-2
+matmul-1-static-3
+matmul-1-static-4
+matmul-1-static-5
+matmul-2-dynamic-1
+matmul-2-dynamic-2
+matmul-2-dynamic-3
+matmul-2-dynamic-4
+matmul-2-dynamic-5
+matmul-2-static-1
+matmul-2-static-2
+matmul-2-static-3
+matmul-2-static-4
+matmul-2-static-5
+matmul-3-dynamic-1
+matmul-3-dynamic-2
+matmul-3-dynamic-3
+matmul-3-dynamic-4
+matmul-3-dynamic-5
+matmul-3-static-1
+matmul-3-static-2
+matmul-3-static-3
+matmul-3-static-4
+matmul-3-static-5
+matmul-4-dynamic-1
+matmul-4-dynamic-2
+matmul-4-dynamic-3
+matmul-4-dynamic-4
+matmul-4-dynamic-5
+matmul-4-static-1
+matmul-4-static-2
+matmul-4-static-3
+matmul-4-static-4
+matmul-4-static-5
+vecmul-1-dynamic-1
+vecmul-1-dynamic-2
+vecmul-1-dynamic-3
+vecmul-1-dynamic-4
+vecmul-1-dynamic-5
+vecmul-1-static-1
+vecmul-1-static-2
+vecmul-1-static-3
+vecmul-1-static-4
+vecmul-1-static-5
+vecmul-2-dynamic-1
+vecmul-2-dynamic-2
+vecmul-2-dynamic-3
+vecmul-2-dynamic-4
+vecmul-2-dynamic-5
+vecmul-2-static-1
+vecmul-2-static-2
+vecmul-2-static-3
+vecmul-2-static-4
+vecmul-2-static-5
+vecmul-3-dynamic-1
+vecmul-3-dynamic-2
+vecmul-3-dynamic-3
+vecmul-3-dynamic-4
+vecmul-3-dynamic-5
+vecmul-3-static-1
+vecmul-3-static-2
+vecmul-3-static-3
+vecmul-3-static-4
+vecmul-3-static-5
+vecmul-4-dynamic-1
+vecmul-4-dynamic-2
+vecmul-4-dynamic-3
+vecmul-4-dynamic-4
+vecmul-4-dynamic-5
+vecmul-4-static-1
+vecmul-4-static-2
+vecmul-4-static-3
+vecmul-4-static-4
+vecmul-4-static-5

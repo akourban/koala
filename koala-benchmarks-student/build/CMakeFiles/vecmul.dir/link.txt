@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/vecmul.dir/link.d CMakeFiles/vecmul.dir/vecmul.c.o -o vecmul  /home/anissa/bin/koala/lib/libkoala.a

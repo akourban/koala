@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/reduction-operations.dir/link.d "CMakeFiles/reduction-operations.dir/reduction-operations.c.o" -o reduction-operations  ../libkoala.a

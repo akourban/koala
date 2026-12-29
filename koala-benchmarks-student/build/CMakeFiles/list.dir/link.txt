@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/list.dir/link.d CMakeFiles/list.dir/list.c.o -o list  /home/anissa/bin/koala/lib/libkoala.a

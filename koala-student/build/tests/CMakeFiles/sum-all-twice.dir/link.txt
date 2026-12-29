@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/sum-all-twice.dir/link.d "CMakeFiles/sum-all-twice.dir/sum-all-twice.c.o" -o sum-all-twice  ../libkoala.a

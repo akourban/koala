@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/sum-all-decrement.dir/link.d "CMakeFiles/sum-all-decrement.dir/sum-all-decrement.c.o" -o sum-all-decrement  ../libkoala.a

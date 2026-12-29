@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/add-to-all-decrement.dir/link.d "CMakeFiles/add-to-all-decrement.dir/add-to-all-decrement.c.o" -o add-to-all-decrement  ../libkoala.a

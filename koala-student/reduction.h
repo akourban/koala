@@ -1,0 +1,18 @@
+#ifndef __REDUCTION_H
+#define __REDUCTION_H
+
+typedef enum {
+  REDUCTION_NONE,
+  REDUCTION_SUM,
+  REDUCTION_DIFFERENCE,
+  REDUCTION_PRODUCT,
+  REDUCTION_BINARY_AND,
+  REDUCTION_BINARY_OR
+} reduction_op;
+
+typedef enum {
+  REDUCTION_INT,
+  REDUCTION_DOUBLE
+} reduction_t;
+
+#endif // __REDUCTION_H

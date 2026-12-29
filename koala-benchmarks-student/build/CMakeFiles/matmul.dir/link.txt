@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/matmul.dir/link.d CMakeFiles/matmul.dir/matmul.c.o -o matmul  /home/anissa/bin/koala/lib/libkoala.a

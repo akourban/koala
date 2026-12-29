@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/no-tasks.dir/link.d "CMakeFiles/no-tasks.dir/no-tasks.c.o" -o no-tasks  ../libkoala.a

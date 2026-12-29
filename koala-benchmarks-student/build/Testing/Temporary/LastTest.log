@@ -1,0 +1,2723 @@
+Start testing: Dec 29 13:49 CET
+----------------------------------------------------------
+1/160 Testing: dot-1-dynamic-1
+1/160 Test: dot-1-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-1-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-1-dynamic-1" end time: Dec 29 13:49 CET
+"dot-1-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/160 Testing: dot-1-dynamic-2
+2/160 Test: dot-1-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-1-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-1-dynamic-2" end time: Dec 29 13:49 CET
+"dot-1-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/160 Testing: dot-1-dynamic-3
+3/160 Test: dot-1-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-1-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-1-dynamic-3" end time: Dec 29 13:49 CET
+"dot-1-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/160 Testing: dot-1-dynamic-4
+4/160 Test: dot-1-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-1-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-1-dynamic-4" end time: Dec 29 13:49 CET
+"dot-1-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/160 Testing: dot-1-dynamic-5
+5/160 Test: dot-1-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-1-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-1-dynamic-5" end time: Dec 29 13:49 CET
+"dot-1-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/160 Testing: dot-1-static-1
+6/160 Test: dot-1-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-1-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-1-static-1" end time: Dec 29 13:49 CET
+"dot-1-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/160 Testing: dot-1-static-2
+7/160 Test: dot-1-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-1-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-1-static-2" end time: Dec 29 13:49 CET
+"dot-1-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/160 Testing: dot-1-static-3
+8/160 Test: dot-1-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-1-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-1-static-3" end time: Dec 29 13:49 CET
+"dot-1-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/160 Testing: dot-1-static-4
+9/160 Test: dot-1-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-1-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-1-static-4" end time: Dec 29 13:49 CET
+"dot-1-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/160 Testing: dot-1-static-5
+10/160 Test: dot-1-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-1-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-1-static-5" end time: Dec 29 13:49 CET
+"dot-1-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/160 Testing: dot-2-dynamic-1
+11/160 Test: dot-2-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-2-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-2-dynamic-1" end time: Dec 29 13:49 CET
+"dot-2-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/160 Testing: dot-2-dynamic-2
+12/160 Test: dot-2-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-2-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-2-dynamic-2" end time: Dec 29 13:49 CET
+"dot-2-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/160 Testing: dot-2-dynamic-3
+13/160 Test: dot-2-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-2-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-2-dynamic-3" end time: Dec 29 13:49 CET
+"dot-2-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/160 Testing: dot-2-dynamic-4
+14/160 Test: dot-2-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-2-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-2-dynamic-4" end time: Dec 29 13:49 CET
+"dot-2-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/160 Testing: dot-2-dynamic-5
+15/160 Test: dot-2-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-2-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-2-dynamic-5" end time: Dec 29 13:49 CET
+"dot-2-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/160 Testing: dot-2-static-1
+16/160 Test: dot-2-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-2-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-2-static-1" end time: Dec 29 13:49 CET
+"dot-2-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/160 Testing: dot-2-static-2
+17/160 Test: dot-2-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-2-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-2-static-2" end time: Dec 29 13:49 CET
+"dot-2-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/160 Testing: dot-2-static-3
+18/160 Test: dot-2-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-2-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-2-static-3" end time: Dec 29 13:49 CET
+"dot-2-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/160 Testing: dot-2-static-4
+19/160 Test: dot-2-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-2-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-2-static-4" end time: Dec 29 13:49 CET
+"dot-2-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/160 Testing: dot-2-static-5
+20/160 Test: dot-2-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-2-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-2-static-5" end time: Dec 29 13:49 CET
+"dot-2-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/160 Testing: dot-3-dynamic-1
+21/160 Test: dot-3-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-3-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-3-dynamic-1" end time: Dec 29 13:49 CET
+"dot-3-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/160 Testing: dot-3-dynamic-2
+22/160 Test: dot-3-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-3-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-3-dynamic-2" end time: Dec 29 13:49 CET
+"dot-3-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/160 Testing: dot-3-dynamic-3
+23/160 Test: dot-3-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-3-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-3-dynamic-3" end time: Dec 29 13:49 CET
+"dot-3-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/160 Testing: dot-3-dynamic-4
+24/160 Test: dot-3-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-3-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-3-dynamic-4" end time: Dec 29 13:49 CET
+"dot-3-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/160 Testing: dot-3-dynamic-5
+25/160 Test: dot-3-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-3-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-3-dynamic-5" end time: Dec 29 13:49 CET
+"dot-3-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/160 Testing: dot-3-static-1
+26/160 Test: dot-3-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-3-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-3-static-1" end time: Dec 29 13:49 CET
+"dot-3-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/160 Testing: dot-3-static-2
+27/160 Test: dot-3-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-3-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-3-static-2" end time: Dec 29 13:49 CET
+"dot-3-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/160 Testing: dot-3-static-3
+28/160 Test: dot-3-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-3-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-3-static-3" end time: Dec 29 13:49 CET
+"dot-3-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/160 Testing: dot-3-static-4
+29/160 Test: dot-3-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-3-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-3-static-4" end time: Dec 29 13:49 CET
+"dot-3-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/160 Testing: dot-3-static-5
+30/160 Test: dot-3-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-3-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-3-static-5" end time: Dec 29 13:49 CET
+"dot-3-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/160 Testing: dot-4-dynamic-1
+31/160 Test: dot-4-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-4-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-4-dynamic-1" end time: Dec 29 13:49 CET
+"dot-4-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/160 Testing: dot-4-dynamic-2
+32/160 Test: dot-4-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-4-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-4-dynamic-2" end time: Dec 29 13:49 CET
+"dot-4-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/160 Testing: dot-4-dynamic-3
+33/160 Test: dot-4-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-4-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-4-dynamic-3" end time: Dec 29 13:49 CET
+"dot-4-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/160 Testing: dot-4-dynamic-4
+34/160 Test: dot-4-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-4-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-4-dynamic-4" end time: Dec 29 13:49 CET
+"dot-4-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/160 Testing: dot-4-dynamic-5
+35/160 Test: dot-4-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-4-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-4-dynamic-5" end time: Dec 29 13:49 CET
+"dot-4-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/160 Testing: dot-4-static-1
+36/160 Test: dot-4-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-4-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-4-static-1" end time: Dec 29 13:49 CET
+"dot-4-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/160 Testing: dot-4-static-2
+37/160 Test: dot-4-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-4-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-4-static-2" end time: Dec 29 13:49 CET
+"dot-4-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/160 Testing: dot-4-static-3
+38/160 Test: dot-4-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-4-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-4-static-3" end time: Dec 29 13:49 CET
+"dot-4-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/160 Testing: dot-4-static-4
+39/160 Test: dot-4-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-4-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-4-static-4" end time: Dec 29 13:49 CET
+"dot-4-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/160 Testing: dot-4-static-5
+40/160 Test: dot-4-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/dot"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"dot-4-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: 20059
+    KOALA result: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"dot-4-static-5" end time: Dec 29 13:49 CET
+"dot-4-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/160 Testing: list-1-dynamic-1
+41/160 Test: list-1-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-1-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-1-dynamic-1" end time: Dec 29 13:49 CET
+"list-1-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/160 Testing: list-1-dynamic-2
+42/160 Test: list-1-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-1-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-1-dynamic-2" end time: Dec 29 13:49 CET
+"list-1-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/160 Testing: list-1-dynamic-3
+43/160 Test: list-1-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-1-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-1-dynamic-3" end time: Dec 29 13:49 CET
+"list-1-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/160 Testing: list-1-dynamic-4
+44/160 Test: list-1-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-1-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-1-dynamic-4" end time: Dec 29 13:49 CET
+"list-1-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/160 Testing: list-1-dynamic-5
+45/160 Test: list-1-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-1-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-1-dynamic-5" end time: Dec 29 13:49 CET
+"list-1-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+46/160 Testing: list-1-static-1
+46/160 Test: list-1-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-1-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-1-static-1" end time: Dec 29 13:49 CET
+"list-1-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/160 Testing: list-1-static-2
+47/160 Test: list-1-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-1-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-1-static-2" end time: Dec 29 13:49 CET
+"list-1-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+48/160 Testing: list-1-static-3
+48/160 Test: list-1-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-1-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-1-static-3" end time: Dec 29 13:49 CET
+"list-1-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+49/160 Testing: list-1-static-4
+49/160 Test: list-1-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-1-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-1-static-4" end time: Dec 29 13:49 CET
+"list-1-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+50/160 Testing: list-1-static-5
+50/160 Test: list-1-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-1-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-1-static-5" end time: Dec 29 13:49 CET
+"list-1-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/160 Testing: list-2-dynamic-1
+51/160 Test: list-2-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-2-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-2-dynamic-1" end time: Dec 29 13:49 CET
+"list-2-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+52/160 Testing: list-2-dynamic-2
+52/160 Test: list-2-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-2-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-2-dynamic-2" end time: Dec 29 13:49 CET
+"list-2-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+53/160 Testing: list-2-dynamic-3
+53/160 Test: list-2-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-2-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-2-dynamic-3" end time: Dec 29 13:49 CET
+"list-2-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+54/160 Testing: list-2-dynamic-4
+54/160 Test: list-2-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-2-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-2-dynamic-4" end time: Dec 29 13:49 CET
+"list-2-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+55/160 Testing: list-2-dynamic-5
+55/160 Test: list-2-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-2-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-2-dynamic-5" end time: Dec 29 13:49 CET
+"list-2-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+56/160 Testing: list-2-static-1
+56/160 Test: list-2-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-2-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-2-static-1" end time: Dec 29 13:49 CET
+"list-2-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+57/160 Testing: list-2-static-2
+57/160 Test: list-2-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-2-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-2-static-2" end time: Dec 29 13:49 CET
+"list-2-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+58/160 Testing: list-2-static-3
+58/160 Test: list-2-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-2-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-2-static-3" end time: Dec 29 13:49 CET
+"list-2-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+59/160 Testing: list-2-static-4
+59/160 Test: list-2-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-2-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-2-static-4" end time: Dec 29 13:49 CET
+"list-2-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+60/160 Testing: list-2-static-5
+60/160 Test: list-2-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-2-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-2-static-5" end time: Dec 29 13:49 CET
+"list-2-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+61/160 Testing: list-3-dynamic-1
+61/160 Test: list-3-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-3-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-3-dynamic-1" end time: Dec 29 13:49 CET
+"list-3-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+62/160 Testing: list-3-dynamic-2
+62/160 Test: list-3-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-3-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-3-dynamic-2" end time: Dec 29 13:49 CET
+"list-3-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+63/160 Testing: list-3-dynamic-3
+63/160 Test: list-3-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-3-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-3-dynamic-3" end time: Dec 29 13:49 CET
+"list-3-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+64/160 Testing: list-3-dynamic-4
+64/160 Test: list-3-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-3-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-3-dynamic-4" end time: Dec 29 13:49 CET
+"list-3-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+65/160 Testing: list-3-dynamic-5
+65/160 Test: list-3-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-3-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-3-dynamic-5" end time: Dec 29 13:49 CET
+"list-3-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+66/160 Testing: list-3-static-1
+66/160 Test: list-3-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-3-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-3-static-1" end time: Dec 29 13:49 CET
+"list-3-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+67/160 Testing: list-3-static-2
+67/160 Test: list-3-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-3-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-3-static-2" end time: Dec 29 13:49 CET
+"list-3-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+68/160 Testing: list-3-static-3
+68/160 Test: list-3-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-3-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-3-static-3" end time: Dec 29 13:49 CET
+"list-3-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+69/160 Testing: list-3-static-4
+69/160 Test: list-3-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-3-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-3-static-4" end time: Dec 29 13:49 CET
+"list-3-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+70/160 Testing: list-3-static-5
+70/160 Test: list-3-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-3-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-3-static-5" end time: Dec 29 13:49 CET
+"list-3-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+71/160 Testing: list-4-dynamic-1
+71/160 Test: list-4-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-4-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-4-dynamic-1" end time: Dec 29 13:49 CET
+"list-4-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+72/160 Testing: list-4-dynamic-2
+72/160 Test: list-4-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-4-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-4-dynamic-2" end time: Dec 29 13:49 CET
+"list-4-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+73/160 Testing: list-4-dynamic-3
+73/160 Test: list-4-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-4-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-4-dynamic-3" end time: Dec 29 13:49 CET
+"list-4-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+74/160 Testing: list-4-dynamic-4
+74/160 Test: list-4-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-4-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-4-dynamic-4" end time: Dec 29 13:49 CET
+"list-4-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+75/160 Testing: list-4-dynamic-5
+75/160 Test: list-4-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-4-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-4-dynamic-5" end time: Dec 29 13:49 CET
+"list-4-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+76/160 Testing: list-4-static-1
+76/160 Test: list-4-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-4-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-4-static-1" end time: Dec 29 13:49 CET
+"list-4-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+77/160 Testing: list-4-static-2
+77/160 Test: list-4-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-4-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-4-static-2" end time: Dec 29 13:49 CET
+"list-4-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+78/160 Testing: list-4-static-3
+78/160 Test: list-4-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-4-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-4-static-3" end time: Dec 29 13:49 CET
+"list-4-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+79/160 Testing: list-4-static-4
+79/160 Test: list-4-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-4-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-4-static-4" end time: Dec 29 13:49 CET
+"list-4-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+80/160 Testing: list-4-static-5
+80/160 Test: list-4-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/list"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"list-4-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+Reference result: [ 2  3  4  5  6 ]
+    KOALA result: [ 1  2  3  4  5 ]
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Failed.
+"list-4-static-5" end time: Dec 29 13:49 CET
+"list-4-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+81/160 Testing: matmul-1-dynamic-1
+81/160 Test: matmul-1-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-1-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-1-dynamic-1" end time: Dec 29 13:49 CET
+"matmul-1-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+82/160 Testing: matmul-1-dynamic-2
+82/160 Test: matmul-1-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-1-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-1-dynamic-2" end time: Dec 29 13:49 CET
+"matmul-1-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+83/160 Testing: matmul-1-dynamic-3
+83/160 Test: matmul-1-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-1-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-1-dynamic-3" end time: Dec 29 13:49 CET
+"matmul-1-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+84/160 Testing: matmul-1-dynamic-4
+84/160 Test: matmul-1-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-1-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-1-dynamic-4" end time: Dec 29 13:49 CET
+"matmul-1-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+85/160 Testing: matmul-1-dynamic-5
+85/160 Test: matmul-1-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-1-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-1-dynamic-5" end time: Dec 29 13:49 CET
+"matmul-1-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+86/160 Testing: matmul-1-static-1
+86/160 Test: matmul-1-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-1-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-1-static-1" end time: Dec 29 13:49 CET
+"matmul-1-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+87/160 Testing: matmul-1-static-2
+87/160 Test: matmul-1-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-1-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-1-static-2" end time: Dec 29 13:49 CET
+"matmul-1-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+88/160 Testing: matmul-1-static-3
+88/160 Test: matmul-1-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-1-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-1-static-3" end time: Dec 29 13:49 CET
+"matmul-1-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+89/160 Testing: matmul-1-static-4
+89/160 Test: matmul-1-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-1-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-1-static-4" end time: Dec 29 13:49 CET
+"matmul-1-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+90/160 Testing: matmul-1-static-5
+90/160 Test: matmul-1-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-1-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-1-static-5" end time: Dec 29 13:49 CET
+"matmul-1-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+91/160 Testing: matmul-2-dynamic-1
+91/160 Test: matmul-2-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-2-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-2-dynamic-1" end time: Dec 29 13:49 CET
+"matmul-2-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+92/160 Testing: matmul-2-dynamic-2
+92/160 Test: matmul-2-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-2-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-2-dynamic-2" end time: Dec 29 13:49 CET
+"matmul-2-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+93/160 Testing: matmul-2-dynamic-3
+93/160 Test: matmul-2-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-2-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-2-dynamic-3" end time: Dec 29 13:49 CET
+"matmul-2-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+94/160 Testing: matmul-2-dynamic-4
+94/160 Test: matmul-2-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-2-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-2-dynamic-4" end time: Dec 29 13:49 CET
+"matmul-2-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+95/160 Testing: matmul-2-dynamic-5
+95/160 Test: matmul-2-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-2-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-2-dynamic-5" end time: Dec 29 13:49 CET
+"matmul-2-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+96/160 Testing: matmul-2-static-1
+96/160 Test: matmul-2-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-2-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-2-static-1" end time: Dec 29 13:49 CET
+"matmul-2-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+97/160 Testing: matmul-2-static-2
+97/160 Test: matmul-2-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-2-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-2-static-2" end time: Dec 29 13:49 CET
+"matmul-2-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+98/160 Testing: matmul-2-static-3
+98/160 Test: matmul-2-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-2-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-2-static-3" end time: Dec 29 13:49 CET
+"matmul-2-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+99/160 Testing: matmul-2-static-4
+99/160 Test: matmul-2-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-2-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-2-static-4" end time: Dec 29 13:49 CET
+"matmul-2-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+100/160 Testing: matmul-2-static-5
+100/160 Test: matmul-2-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-2-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-2-static-5" end time: Dec 29 13:49 CET
+"matmul-2-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+101/160 Testing: matmul-3-dynamic-1
+101/160 Test: matmul-3-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-3-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-3-dynamic-1" end time: Dec 29 13:49 CET
+"matmul-3-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+102/160 Testing: matmul-3-dynamic-2
+102/160 Test: matmul-3-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-3-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-3-dynamic-2" end time: Dec 29 13:49 CET
+"matmul-3-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+103/160 Testing: matmul-3-dynamic-3
+103/160 Test: matmul-3-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-3-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-3-dynamic-3" end time: Dec 29 13:49 CET
+"matmul-3-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+104/160 Testing: matmul-3-dynamic-4
+104/160 Test: matmul-3-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-3-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-3-dynamic-4" end time: Dec 29 13:49 CET
+"matmul-3-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+105/160 Testing: matmul-3-dynamic-5
+105/160 Test: matmul-3-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-3-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-3-dynamic-5" end time: Dec 29 13:49 CET
+"matmul-3-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+106/160 Testing: matmul-3-static-1
+106/160 Test: matmul-3-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-3-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-3-static-1" end time: Dec 29 13:49 CET
+"matmul-3-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+107/160 Testing: matmul-3-static-2
+107/160 Test: matmul-3-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-3-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-3-static-2" end time: Dec 29 13:49 CET
+"matmul-3-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+108/160 Testing: matmul-3-static-3
+108/160 Test: matmul-3-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-3-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-3-static-3" end time: Dec 29 13:49 CET
+"matmul-3-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+109/160 Testing: matmul-3-static-4
+109/160 Test: matmul-3-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-3-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-3-static-4" end time: Dec 29 13:49 CET
+"matmul-3-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+110/160 Testing: matmul-3-static-5
+110/160 Test: matmul-3-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-3-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-3-static-5" end time: Dec 29 13:49 CET
+"matmul-3-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+111/160 Testing: matmul-4-dynamic-1
+111/160 Test: matmul-4-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-4-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-4-dynamic-1" end time: Dec 29 13:49 CET
+"matmul-4-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+112/160 Testing: matmul-4-dynamic-2
+112/160 Test: matmul-4-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-4-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-4-dynamic-2" end time: Dec 29 13:49 CET
+"matmul-4-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+113/160 Testing: matmul-4-dynamic-3
+113/160 Test: matmul-4-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-4-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-4-dynamic-3" end time: Dec 29 13:49 CET
+"matmul-4-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+114/160 Testing: matmul-4-dynamic-4
+114/160 Test: matmul-4-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-4-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-4-dynamic-4" end time: Dec 29 13:49 CET
+"matmul-4-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+115/160 Testing: matmul-4-dynamic-5
+115/160 Test: matmul-4-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-4-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-4-dynamic-5" end time: Dec 29 13:49 CET
+"matmul-4-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+116/160 Testing: matmul-4-static-1
+116/160 Test: matmul-4-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-4-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-4-static-1" end time: Dec 29 13:49 CET
+"matmul-4-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+117/160 Testing: matmul-4-static-2
+117/160 Test: matmul-4-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-4-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-4-static-2" end time: Dec 29 13:49 CET
+"matmul-4-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+118/160 Testing: matmul-4-static-3
+118/160 Test: matmul-4-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-4-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-4-static-3" end time: Dec 29 13:49 CET
+"matmul-4-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+119/160 Testing: matmul-4-static-4
+119/160 Test: matmul-4-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-4-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-4-static-4" end time: Dec 29 13:49 CET
+"matmul-4-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+120/160 Testing: matmul-4-static-5
+120/160 Test: matmul-4-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/matmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"matmul-4-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"matmul-4-static-5" end time: Dec 29 13:49 CET
+"matmul-4-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+121/160 Testing: vecmul-1-dynamic-1
+121/160 Test: vecmul-1-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-1-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-1-dynamic-1" end time: Dec 29 13:49 CET
+"vecmul-1-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+122/160 Testing: vecmul-1-dynamic-2
+122/160 Test: vecmul-1-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-1-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-1-dynamic-2" end time: Dec 29 13:49 CET
+"vecmul-1-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+123/160 Testing: vecmul-1-dynamic-3
+123/160 Test: vecmul-1-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-1-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-1-dynamic-3" end time: Dec 29 13:49 CET
+"vecmul-1-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+124/160 Testing: vecmul-1-dynamic-4
+124/160 Test: vecmul-1-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-1-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-1-dynamic-4" end time: Dec 29 13:49 CET
+"vecmul-1-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+125/160 Testing: vecmul-1-dynamic-5
+125/160 Test: vecmul-1-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-1-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-1-dynamic-5" end time: Dec 29 13:49 CET
+"vecmul-1-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+126/160 Testing: vecmul-1-static-1
+126/160 Test: vecmul-1-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-1-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-1-static-1" end time: Dec 29 13:49 CET
+"vecmul-1-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+127/160 Testing: vecmul-1-static-2
+127/160 Test: vecmul-1-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-1-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-1-static-2" end time: Dec 29 13:49 CET
+"vecmul-1-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+128/160 Testing: vecmul-1-static-3
+128/160 Test: vecmul-1-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-1-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-1-static-3" end time: Dec 29 13:49 CET
+"vecmul-1-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+129/160 Testing: vecmul-1-static-4
+129/160 Test: vecmul-1-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-1-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-1-static-4" end time: Dec 29 13:49 CET
+"vecmul-1-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+130/160 Testing: vecmul-1-static-5
+130/160 Test: vecmul-1-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-1-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-1-static-5" end time: Dec 29 13:49 CET
+"vecmul-1-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+131/160 Testing: vecmul-2-dynamic-1
+131/160 Test: vecmul-2-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-2-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-2-dynamic-1" end time: Dec 29 13:49 CET
+"vecmul-2-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+132/160 Testing: vecmul-2-dynamic-2
+132/160 Test: vecmul-2-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-2-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-2-dynamic-2" end time: Dec 29 13:49 CET
+"vecmul-2-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+133/160 Testing: vecmul-2-dynamic-3
+133/160 Test: vecmul-2-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-2-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-2-dynamic-3" end time: Dec 29 13:49 CET
+"vecmul-2-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+134/160 Testing: vecmul-2-dynamic-4
+134/160 Test: vecmul-2-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-2-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-2-dynamic-4" end time: Dec 29 13:49 CET
+"vecmul-2-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+135/160 Testing: vecmul-2-dynamic-5
+135/160 Test: vecmul-2-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-2-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-2-dynamic-5" end time: Dec 29 13:49 CET
+"vecmul-2-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+136/160 Testing: vecmul-2-static-1
+136/160 Test: vecmul-2-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-2-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-2-static-1" end time: Dec 29 13:49 CET
+"vecmul-2-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+137/160 Testing: vecmul-2-static-2
+137/160 Test: vecmul-2-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-2-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-2-static-2" end time: Dec 29 13:49 CET
+"vecmul-2-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+138/160 Testing: vecmul-2-static-3
+138/160 Test: vecmul-2-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-2-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-2-static-3" end time: Dec 29 13:49 CET
+"vecmul-2-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+139/160 Testing: vecmul-2-static-4
+139/160 Test: vecmul-2-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-2-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-2-static-4" end time: Dec 29 13:49 CET
+"vecmul-2-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+140/160 Testing: vecmul-2-static-5
+140/160 Test: vecmul-2-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-2-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-2-static-5" end time: Dec 29 13:49 CET
+"vecmul-2-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+141/160 Testing: vecmul-3-dynamic-1
+141/160 Test: vecmul-3-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-3-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-3-dynamic-1" end time: Dec 29 13:49 CET
+"vecmul-3-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+142/160 Testing: vecmul-3-dynamic-2
+142/160 Test: vecmul-3-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-3-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-3-dynamic-2" end time: Dec 29 13:49 CET
+"vecmul-3-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+143/160 Testing: vecmul-3-dynamic-3
+143/160 Test: vecmul-3-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-3-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-3-dynamic-3" end time: Dec 29 13:49 CET
+"vecmul-3-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+144/160 Testing: vecmul-3-dynamic-4
+144/160 Test: vecmul-3-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-3-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-3-dynamic-4" end time: Dec 29 13:49 CET
+"vecmul-3-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+145/160 Testing: vecmul-3-dynamic-5
+145/160 Test: vecmul-3-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-3-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-3-dynamic-5" end time: Dec 29 13:49 CET
+"vecmul-3-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+146/160 Testing: vecmul-3-static-1
+146/160 Test: vecmul-3-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-3-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-3-static-1" end time: Dec 29 13:49 CET
+"vecmul-3-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+147/160 Testing: vecmul-3-static-2
+147/160 Test: vecmul-3-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-3-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-3-static-2" end time: Dec 29 13:49 CET
+"vecmul-3-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+148/160 Testing: vecmul-3-static-3
+148/160 Test: vecmul-3-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-3-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-3-static-3" end time: Dec 29 13:49 CET
+"vecmul-3-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+149/160 Testing: vecmul-3-static-4
+149/160 Test: vecmul-3-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-3-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-3-static-4" end time: Dec 29 13:49 CET
+"vecmul-3-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+150/160 Testing: vecmul-3-static-5
+150/160 Test: vecmul-3-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-3-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-3-static-5" end time: Dec 29 13:49 CET
+"vecmul-3-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+151/160 Testing: vecmul-4-dynamic-1
+151/160 Test: vecmul-4-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-4-dynamic-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-4-dynamic-1" end time: Dec 29 13:49 CET
+"vecmul-4-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+152/160 Testing: vecmul-4-dynamic-2
+152/160 Test: vecmul-4-dynamic-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-4-dynamic-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-4-dynamic-2" end time: Dec 29 13:49 CET
+"vecmul-4-dynamic-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+153/160 Testing: vecmul-4-dynamic-3
+153/160 Test: vecmul-4-dynamic-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-4-dynamic-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-4-dynamic-3" end time: Dec 29 13:49 CET
+"vecmul-4-dynamic-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+154/160 Testing: vecmul-4-dynamic-4
+154/160 Test: vecmul-4-dynamic-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-4-dynamic-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-4-dynamic-4" end time: Dec 29 13:49 CET
+"vecmul-4-dynamic-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+155/160 Testing: vecmul-4-dynamic-5
+155/160 Test: vecmul-4-dynamic-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-4-dynamic-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-4-dynamic-5" end time: Dec 29 13:49 CET
+"vecmul-4-dynamic-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+156/160 Testing: vecmul-4-static-1
+156/160 Test: vecmul-4-static-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-4-static-1" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-4-static-1" end time: Dec 29 13:49 CET
+"vecmul-4-static-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+157/160 Testing: vecmul-4-static-2
+157/160 Test: vecmul-4-static-2
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-4-static-2" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-4-static-2" end time: Dec 29 13:49 CET
+"vecmul-4-static-2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+158/160 Testing: vecmul-4-static-3
+158/160 Test: vecmul-4-static-3
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-4-static-3" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-4-static-3" end time: Dec 29 13:49 CET
+"vecmul-4-static-3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+159/160 Testing: vecmul-4-static-4
+159/160 Test: vecmul-4-static-4
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-4-static-4" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-4-static-4" end time: Dec 29 13:49 CET
+"vecmul-4-static-4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+160/160 Testing: vecmul-4-static-5
+160/160 Test: vecmul-4-static-5
+Command: "/home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build/vecmul"
+Directory: /home/anissa/M1/S1/aise/koala/koala-benchmarks-student/build
+"vecmul-4-static-5" start time: Dec 29 13:49 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"vecmul-4-static-5" end time: Dec 29 13:49 CET
+"vecmul-4-static-5" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 29 13:49 CET

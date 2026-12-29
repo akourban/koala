@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/anissa/M1/S1/aise/koala/koala-student/build/cmake_install.cmake",
+		"/home/anissa/M1/S1/aise/koala/koala-student/build/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

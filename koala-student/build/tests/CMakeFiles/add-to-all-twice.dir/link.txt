@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/add-to-all-twice.dir/link.d "CMakeFiles/add-to-all-twice.dir/add-to-all-twice.c.o" -o add-to-all-twice  ../libkoala.a

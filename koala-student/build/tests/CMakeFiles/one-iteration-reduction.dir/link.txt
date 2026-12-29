@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/one-iteration-reduction.dir/link.d "CMakeFiles/one-iteration-reduction.dir/one-iteration-reduction.c.o" -o one-iteration-reduction  ../libkoala.a

@@ -1,0 +1,7 @@
+/home/anissa/bin/koala/lib/libkoala.a
+/home/anissa/bin/koala/include/koala.h
+/home/anissa/bin/koala/include/reduction.h
+/home/anissa/bin/koala/lib/cmake/KOALA/KOALATargets.cmake
+/home/anissa/bin/koala/lib/cmake/KOALA/KOALATargets-noconfig.cmake
+/home/anissa/bin/koala/lib/cmake/KOALA/KOALAConfig.cmake
+/home/anissa/bin/koala/lib/cmake/KOALA/KOALAConfigVersion.cmake

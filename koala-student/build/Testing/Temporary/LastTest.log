@@ -1,0 +1,315 @@
+Start testing: Dec 29 13:46 CET
+----------------------------------------------------------
+1/400 Testing: add-to-all-1-dynamic-1
+1/400 Test: add-to-all-1-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/add-to-all"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"add-to-all-1-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"add-to-all-1-dynamic-1" end time: Dec 29 13:46 CET
+"add-to-all-1-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/400 Testing: add-to-all-2-dynamic-1
+11/400 Test: add-to-all-2-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/add-to-all"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"add-to-all-2-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"add-to-all-2-dynamic-1" end time: Dec 29 13:46 CET
+"add-to-all-2-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/400 Testing: add-to-all-3-dynamic-1
+21/400 Test: add-to-all-3-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/add-to-all"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"add-to-all-3-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"add-to-all-3-dynamic-1" end time: Dec 29 13:46 CET
+"add-to-all-3-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/400 Testing: add-to-all-4-dynamic-1
+31/400 Test: add-to-all-4-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/add-to-all"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"add-to-all-4-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"add-to-all-4-dynamic-1" end time: Dec 29 13:46 CET
+"add-to-all-4-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/400 Testing: add-to-all-decrement-1-dynamic-1
+41/400 Test: add-to-all-decrement-1-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/add-to-all-decrement"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"add-to-all-decrement-1-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"add-to-all-decrement-1-dynamic-1" end time: Dec 29 13:46 CET
+"add-to-all-decrement-1-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/400 Testing: add-to-all-decrement-2-dynamic-1
+51/400 Test: add-to-all-decrement-2-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/add-to-all-decrement"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"add-to-all-decrement-2-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"add-to-all-decrement-2-dynamic-1" end time: Dec 29 13:46 CET
+"add-to-all-decrement-2-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+61/400 Testing: add-to-all-decrement-3-dynamic-1
+61/400 Test: add-to-all-decrement-3-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/add-to-all-decrement"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"add-to-all-decrement-3-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"add-to-all-decrement-3-dynamic-1" end time: Dec 29 13:46 CET
+"add-to-all-decrement-3-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+71/400 Testing: add-to-all-decrement-4-dynamic-1
+71/400 Test: add-to-all-decrement-4-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/add-to-all-decrement"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"add-to-all-decrement-4-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"add-to-all-decrement-4-dynamic-1" end time: Dec 29 13:46 CET
+"add-to-all-decrement-4-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+81/400 Testing: add-to-all-twice-1-dynamic-1
+81/400 Test: add-to-all-twice-1-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/add-to-all-twice"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"add-to-all-twice-1-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"add-to-all-twice-1-dynamic-1" end time: Dec 29 13:46 CET
+"add-to-all-twice-1-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+91/400 Testing: add-to-all-twice-2-dynamic-1
+91/400 Test: add-to-all-twice-2-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/add-to-all-twice"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"add-to-all-twice-2-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"add-to-all-twice-2-dynamic-1" end time: Dec 29 13:46 CET
+"add-to-all-twice-2-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+101/400 Testing: add-to-all-twice-3-dynamic-1
+101/400 Test: add-to-all-twice-3-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/add-to-all-twice"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"add-to-all-twice-3-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"add-to-all-twice-3-dynamic-1" end time: Dec 29 13:46 CET
+"add-to-all-twice-3-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+111/400 Testing: add-to-all-twice-4-dynamic-1
+111/400 Test: add-to-all-twice-4-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/add-to-all-twice"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"add-to-all-twice-4-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+Bad results :-(
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"add-to-all-twice-4-dynamic-1" end time: Dec 29 13:46 CET
+"add-to-all-twice-4-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+281/400 Testing: no-tasks-1-dynamic-1
+281/400 Test: no-tasks-1-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/no-tasks"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"no-tasks-1-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"no-tasks-1-dynamic-1" end time: Dec 29 13:46 CET
+"no-tasks-1-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+291/400 Testing: no-tasks-2-dynamic-1
+291/400 Test: no-tasks-2-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/no-tasks"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"no-tasks-2-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"no-tasks-2-dynamic-1" end time: Dec 29 13:46 CET
+"no-tasks-2-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+301/400 Testing: no-tasks-3-dynamic-1
+301/400 Test: no-tasks-3-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/no-tasks"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"no-tasks-3-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"no-tasks-3-dynamic-1" end time: Dec 29 13:46 CET
+"no-tasks-3-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+311/400 Testing: no-tasks-4-dynamic-1
+311/400 Test: no-tasks-4-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/no-tasks"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"no-tasks-4-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"no-tasks-4-dynamic-1" end time: Dec 29 13:46 CET
+"no-tasks-4-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+321/400 Testing: one-iteration-1-dynamic-1
+321/400 Test: one-iteration-1-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/one-iteration"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"one-iteration-1-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"one-iteration-1-dynamic-1" end time: Dec 29 13:46 CET
+"one-iteration-1-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+331/400 Testing: one-iteration-2-dynamic-1
+331/400 Test: one-iteration-2-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/one-iteration"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"one-iteration-2-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"one-iteration-2-dynamic-1" end time: Dec 29 13:46 CET
+"one-iteration-2-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+341/400 Testing: one-iteration-3-dynamic-1
+341/400 Test: one-iteration-3-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/one-iteration"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"one-iteration-3-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"one-iteration-3-dynamic-1" end time: Dec 29 13:46 CET
+"one-iteration-3-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+351/400 Testing: one-iteration-4-dynamic-1
+351/400 Test: one-iteration-4-dynamic-1
+Command: "/home/anissa/M1/S1/aise/koala/koala-student/build/tests/one-iteration"
+Directory: /home/anissa/M1/S1/aise/koala/koala-student/build/tests
+"one-iteration-4-dynamic-1" start time: Dec 29 13:46 CET
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"one-iteration-4-dynamic-1" end time: Dec 29 13:46 CET
+"one-iteration-4-dynamic-1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 29 13:46 CET
